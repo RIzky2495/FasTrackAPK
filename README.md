@@ -17,23 +17,7 @@ Dikembangkan sebagai Final Project mata kuliah **Pemrograman Berorientasi Objek 
 
 ---
 
-## Cara Menjalankan Aplikasi
 
-1. Buka folder project `/Users/m1/AndroidStudioProjects/rizky` di **Android Studio**.
-2. Pastikan Gradle Sync selesai (konfigurasi toolchain Java 21 sudah disiapkan pada `app/build.gradle.kts` dan `gradle.properties`).
-3. Jalankan konfigurasi `app` pada Emulator Android atau perangkat fisik (Android 8.0 / API 26 ke atas).
-4. Untuk membangun file APK debug melalui Gradle:
-   ```bash
-   ./gradlew app:assembleDebug
-   ```
-   File APK hasil build tersedia di:
-   `app/build/outputs/apk/debug/app-debug.apk`
-5. Untuk menjalankan unit test domain & logika bisnis:
-   ```bash
-   ./gradlew app:testDebugUnitTest
-   ```
-
----
 
 ## Akun Demo Lokal
 
