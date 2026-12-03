@@ -1,6 +1,6 @@
 # FasTrack — Lapor Mudah, Fasilitas Terjaga
 
-Aplikasi Android native berbasis **Java** dan **XML Layout** untuk pelaporan serta pemantauan perbaikan kerusakan fasilitas umum secara terintegrasi dan offline-first, mendukung **SDG 11: Sustainable Cities and Communities**.
+Aplikasi Android native berbasis **Java** dan **XML Layout** untuk pelaporan serta pemantauan perbaikan kerusakan fasilitas umum secara terintegrasi dan offline-first, mendukung **SDG 9: Industry, Innovation and Infrastructure**.
 
 Dikembangkan sebagai Final Project mata kuliah **Pemrograman Berorientasi Objek (PBO)** dengan penerapan nyata konsep OOP dan prinsip **SOLID**.
 
